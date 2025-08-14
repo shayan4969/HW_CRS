@@ -167,9 +167,5 @@ if st.sidebar.button("Run evaluation"):
         st.download_button("Download extracted CRS requirements (txt)", data="\n".join(crs_reqs), file_name="crs_reqs.txt")
 
 st.markdown("----")
-st.markdown("**Notes & tips**")
-st.markdown("""
-- This is a prototype. For production, integrate robust parsing for PDFs and DOCX (OCR for scanned PDFs), more advanced requirement splitting heuristics, and a reliable semantic embedding model (`sentence-transformers`).
-- The app will attempt to use `sentence-transformers` if installed; otherwise it falls back to fuzzy matching (difflib).
-- To install required packages: `pip install streamlit python-docx PyMuPDF sentence-transformers` (sentence-transformers optional but recommended).
-""")
+
+
